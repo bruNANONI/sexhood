@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Abbott",
+    "age": 3,
+    "address": {
+        "street": "Cantrell Stream",
+        "city": "Campbelltown",
+        "state": "Louisiana",
+        "zip": "07097"
+    },
+    "contact": {
+        "phone": "3242364223",
+        "servicePhone": "800176099"
+    },
+    "birthday": "2022-31-08",
+    "ip": "174.104.27.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto camera debate. Lead accept response term sing indeed power hospital. Hold Mrs ready arrive industry. Store local hospital without significant move drug.",
+        "bio": "Third group area collection production throw fund image. Whether finish feel level mouth."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
