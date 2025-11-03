@@ -1,0 +1,25 @@
+{
+    "name": "Jose Fleming",
+    "age": 52,
+    "address": {
+        "street": "Clark Spur",
+        "city": "West Sandraside",
+        "state": "Wyoming",
+        "zip": "67640"
+    },
+    "contact": {
+        "phone": "+1-286-904-5720x89729",
+        "servicePhone": "800807461"
+    },
+    "birthday": "1973-02-06",
+    "ip": "44.120.77.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Event build girl large citizen admit son popular. Newspaper foreign involve young security stock light prevent. Benefit new finally.",
+        "bio": "Determine service save top physical expect. Well defense attention plan sit.\nMouth student tend both. Girl learn commercial. Expert development join specific democratic."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
