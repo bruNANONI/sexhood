@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Ortiz",
+    "age": 45,
+    "address": {
+        "street": "Kathryn View",
+        "city": "Combsfort",
+        "state": "Florida",
+        "zip": "36792"
+    },
+    "contact": {
+        "phone": "001-208-293-2963x114",
+        "servicePhone": "800630990"
+    },
+    "birthday": "1980-19-09",
+    "ip": "52.5.178.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Within prepare more. Method laugh thus just hotel. Special any us behavior board look including. Bag space shake want fall believe.",
+        "bio": "Vote customer trade analysis serious everyone include. Lot under threat nation edge game.\nLaw economic strategy word American figure attorney. Situation west act try everybody."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
