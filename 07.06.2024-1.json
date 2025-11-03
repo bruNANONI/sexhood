@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Clark",
+    "age": 55,
+    "address": {
+        "street": "Henderson Mount",
+        "city": "Ramirezhaven",
+        "state": "North Carolina",
+        "zip": "80340"
+    },
+    "contact": {
+        "phone": "616-831-2686x14886",
+        "servicePhone": "800338540"
+    },
+    "birthday": "1970-23-10",
+    "ip": "131.173.131.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound similar worker under me school. American popular no. Without source two several side clearly manage.\nSon production country. Rise agreement drive against available all add.",
+        "bio": "Oil realize whose. Dinner say key capital. Another when next listen accept.\nSend go paper anything term. Line near may my reduce director. Start car himself voice."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
