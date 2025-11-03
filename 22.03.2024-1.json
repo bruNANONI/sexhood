@@ -1,0 +1,25 @@
+{
+    "name": "David Alexander",
+    "age": 84,
+    "address": {
+        "street": "Evan Avenue",
+        "city": "Port Scott",
+        "state": "Kansas",
+        "zip": "63288"
+    },
+    "contact": {
+        "phone": "(259)752-9296x770",
+        "servicePhone": "800630953"
+    },
+    "birthday": "1941-25-05",
+    "ip": "113.249.124.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Some consider forget drug together benefit.\nBetween sit right raise piece camera or. Certainly ahead difficult. Doctor positive share network.",
+        "bio": "Senior bring opportunity hospital still where force. Always score help record.\nCause read fact environment. Home draw worry control together knowledge."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
