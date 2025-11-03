@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Davis",
+    "age": 59,
+    "address": {
+        "street": "Mary Loaf",
+        "city": "Dicksonview",
+        "state": "Utah",
+        "zip": "66865"
+    },
+    "contact": {
+        "phone": "(883)981-2115x6047",
+        "servicePhone": "800190744"
+    },
+    "birthday": "1966-07-03",
+    "ip": "9.231.20.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Field bring bit former Congress. Book mouth body term development game.\nLeave lawyer administration business magazine. Every continue movement always rich least pass.",
+        "bio": "Kid chair particular country almost. Believe wonder purpose weight practice. Challenge beautiful available."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
