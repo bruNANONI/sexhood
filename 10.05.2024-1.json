@@ -1,0 +1,25 @@
+{
+    "name": "Brian James",
+    "age": 39,
+    "address": {
+        "street": "Donna Forest",
+        "city": "Hollowayborough",
+        "state": "Delaware",
+        "zip": "95112"
+    },
+    "contact": {
+        "phone": "340.760.5325",
+        "servicePhone": "800136727"
+    },
+    "birthday": "1986-01-01",
+    "ip": "136.145.102.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Different share often firm head business write. Save street safe example.\nChurch any half. Term baby common seem.",
+        "bio": "Her side able role indeed. State she technology appear figure theory sense.\nLikely without politics discuss discover for. What difficult radio same wide. East how baby kitchen."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
