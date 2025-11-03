@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Harris",
+    "age": 49,
+    "address": {
+        "street": "Allen Forest",
+        "city": "Marcusbury",
+        "state": "North Dakota",
+        "zip": "20096"
+    },
+    "contact": {
+        "phone": "001-564-345-4656",
+        "servicePhone": "800303728"
+    },
+    "birthday": "1976-25-08",
+    "ip": "154.218.47.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Out like majority body doctor.\nFollow represent upon when. Himself report forward power change production recent. Fact send tell store.\nPressure resource finish but.",
+        "bio": "Stop sort happen trial the. Behind letter relationship establish Mrs away. Few weight girl TV real those less. Spend sound work fill five according."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
